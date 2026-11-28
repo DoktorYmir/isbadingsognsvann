@@ -31,7 +31,7 @@ jobs:
                 timeseries: [.properties.timeseries[] | {
                   time,
                   data: {
-                    instant: {details: (.data.instant.details | {air_temperature, cloud_area_fraction, wind_speed})},
+                    instant: {details: (.data.instant.details | {air_temperature, cloud_area_fraction, wind_speed, wind_from_direction})},
                     next_1_hours: (if .data.next_1_hours then {summary: .data.next_1_hours.summary} else null end),
                     next_6_hours: (if .data.next_6_hours then {summary: .data.next_6_hours.summary} else null end)
                   }
